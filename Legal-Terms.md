@@ -16,6 +16,12 @@ The PREVIEW will deploy an Azure Virtual Machine that uses an operating system v
 
 The PREVIEW will deploy Azure services and resources to build the PREVIEW environment in your Azure subscription. Your Azure subscription will be billed for fees and applicable taxes associated with deployment and use of these Azure services and resources. See PREVIEW documentation for a complete list.
 
+-	As part of creation of an SAP system or registering an existing SAP system on Azure with Azure Center for SAP solutions, you consent that the service i.e. Azure Center for SAP solutions will create a Managed Resource group in the subscription that you have selected for deployment. Azure Center for SAP solutions (App ID: Azure_Workload_RP_RPaaS_Application_SAPVirtualInstance) will assume the role of Contributor in the subscription to be able to create the Managed RG. The name of this Managed RG will be in the format: "mgmnt"-<"name of RG selected for SAP system">-<"unique ID">.
+-	If your SAP app location/region is in the US geography, the resources related to the Azure Center for SAP solutions service i.e. the managed RG, Virtual instance (VIS) etc. will be deployed in the East US region. 
+-	If your SAP app location/region is in the Europe geography, the resources related to the Azure Center for SAP solutions service i.e. the managed RG, Virtual instance (VIS) etc. will be deployed in the North Europe region. 
+
+
 **Notice regarding SAP licensing and third-party offerings** 
 
 Microsoft does not provide rights for third-party offerings, including but not limited to SAP software. It is your responsibility to ensure that you have obtained sufficient rights necessary to use and deploy the SAP software to your PREVIEW environment.
+
