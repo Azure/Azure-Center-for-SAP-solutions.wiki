@@ -15,8 +15,10 @@
 1. Software installation progress screen might show the Current step as Performing PreInstall Steps and remains there throughout the install process. 
 * The fix is in progress for this issue and it will be resolved soon.
 
+2. When software installation fails with any error, there is no retry option available for the user. The resources of this SAP system and the Virtual Instance for SAP solutions resource need to be deleted and a new system has to be setup starting with creation of infrastructure.
+
 # ACS Monitoring
 
 1. While creating a new AMS resource, if you choose an RG which is different than the RG of VIS, then deployment will fail. Team is currently fixing the issue. After fix, you will be able to select any RG to create AMS resource. 
 
-2. When software installation fails with any error, there is no retry option available for the user. The resources of this SAP system and the Virtual Instance for SAP solutions resource need to be deleted and a new system has to be setup starting with creation of infrastructure.
+2. Health and status for HA systems is currently not working. Team is working to fix the issue. ETA 3/17.
