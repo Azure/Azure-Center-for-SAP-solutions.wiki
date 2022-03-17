@@ -7,7 +7,7 @@
 -	Deleting a VIS is a permanent action, it can’t be reversed
 -	Deleting a VIS will delete the VIS, ASCS, APP and DB Instances attached to the VIS
 -	Any azure physical resources such as Virtual Machines, Disks, NICs etc. will not be deleted
--	Once a VIS is deleted, you can re-register the SAP System via “Add” option on the ACS Center
+-	Once a VIS is deleted, you can re-register the SAP System via “Add” option on the ACSS Center
 -	In the context pane, you can see the “VIS” along with the total count of Application Server Instance(s), Central Server Instance and Database Instance that will be deleted. 
 ![image](https://user-images.githubusercontent.com/8183601/157750484-5d3101ca-a5be-42a1-9391-db1bc3298350.png)
 
@@ -17,7 +17,7 @@
 
 2. When software installation fails with any error, there is no retry option available for the user. The resources of this SAP system and the Virtual Instance for SAP solutions resource need to be deleted and a new system has to be setup starting with creation of infrastructure.
 
-# ACS Monitoring
+# ACSS Monitoring
 
 1. While creating a new AMS resource, if you choose an RG which is different than the RG of VIS, then deployment will fail. Team is currently fixing the issue. After fix, you will be able to select any RG to create AMS resource. 
 
