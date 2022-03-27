@@ -15,7 +15,56 @@
 1. Software installation progress screen might show the Current step as Performing PreInstall Steps and remains there throughout the install process. 
 * The fix is in progress for this issue and it will be resolved soon.
 
-2. When software installation fails with any error, there is no retry option available for the user. The resources of this SAP system and the Virtual Instance for SAP solutions resource need to be deleted and a new system has to be setup starting with creation of infrastructure.
+2. When software installation fails with any error, there is a retry option which can be enabled for customer on request. To request the feature, please raise a github request. Before retrying installation using this link, please make sure all the errors have been fixed and infrastructure has not been changed
+
+3. _Installation Error_
+
+**SAP Install Error Message**
+AnsibleTaskExecutionFailed
+The ansible task 'roles-sap/5.0.1-scs-ha-install : ERS Install: SAPInst' has failed on host <host>.
+Possible Causes: non-zero return code
+
+AnsibleTaskExecutionFailed
+The ansible task 'Execute hdblcm on <dbhost>' has failed on host <dbhost>
+Possible Causes: non-zero return code
+
+AnsibleTaskExecutionFailed
+The ansible task 'roles-sap/5.0.1-scs-ha-install : RESCUE - SCS HA Install: - SCS - Assign ownership' has failed on host <scsvmHostname>
+
+
+**Possible Causes**
+Transient Issue
+
+**Recommended Fix**
+-	Retry the install from portal
+-	If the issue persists, delete the VIS and create the infrastructure again and try the installation.
+
+4. _Installation Error_
+
+**SAP Install Error Message**
+The ansible task 'roles-os/1.3-repository : 1.3 Repository - Check that zypper repos are registered' has failed on host<>.
+
+**Possible Causes**
+This can happen if SUSE IP address is not whitelisted in NSG/Firewall for the app and DB subnets.
+
+**Recommended Fix**
+-	Whitelist SUSE IP addresses. You can follow the steps here. 4.1 Creating Infrastructure Deployment · Azure/Azure-Center-for-SAP-solutions-preview Wiki (github.com)
+-	Retry the install from portal
+-	If the issue persists, delete the VIS and create the infrastructure again and try the installation.
+
+5. _Installation Error_
+
+**SAP Install Error Message**
+The ansible task 'roles-os/1.4-packages : 1.4 Packages: - Update OS packages: REDHAT-8' has failed on host <>.
+
+**Possible Causes**
+This can happen if RedHat IP address is not whitelisted in NSG/Firewall for the app and DB subnets.
+
+**Recommended Fix**
+-	Whitelist SUSE IP addresses. You can follow the steps here. 4.1 Creating Infrastructure Deployment · Azure/Azure-Center-for-SAP-solutions-preview Wiki (github.com)
+-	Retry the install from portal
+-	If the issue persists, delete the VIS and create the infrastructure again and try the installation.
+
 
 # ACSS Monitoring
 
