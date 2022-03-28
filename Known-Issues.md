@@ -20,16 +20,21 @@
 3. _Installation Error_
 
 **SAP Install Error Message**
-AnsibleTaskExecutionFailed
-The ansible task 'roles-sap/5.0.1-scs-ha-install : ERS Install: SAPInst' has failed on host <host>.
-Possible Causes: non-zero return code
 
-AnsibleTaskExecutionFailed
-The ansible task 'Execute hdblcm on <dbhost>' has failed on host <dbhost>
-Possible Causes: non-zero return code
+_AnsibleTaskExecutionFailed_
+_The ansible task 'roles-sap/5.0.1-scs-ha-install : ERS Install: SAPInst' has failed on host <host>._
+_Possible Causes: non-zero return code_
 
-AnsibleTaskExecutionFailed
-The ansible task 'roles-sap/5.0.1-scs-ha-install : RESCUE - SCS HA Install: - SCS - Assign ownership' has failed on host <scsvmHostname>
+OR
+
+_AnsibleTaskExecutionFailed_
+_The ansible task 'Execute hdblcm on <dbhost>' has failed on host <dbhost>_
+_Possible Causes: non-zero return code_
+
+OR
+
+_AnsibleTaskExecutionFailed_
+_The ansible task 'roles-sap/5.0.1-scs-ha-install : RESCUE - SCS HA Install: - SCS - Assign ownership' has failed on host <scsvmHostname>_
 
 
 **Possible Causes**
@@ -41,8 +46,8 @@ Transient Issue
 
 4. _Installation Error_
 
-**SAP Install Error Message**
-The ansible task 'roles-os/1.3-repository : 1.3 Repository - Check that zypper repos are registered' has failed on host<>.
+_**SAP Install Error Message**_
+_The ansible task 'roles-os/1.3-repository : 1.3 Repository - Check that zypper repos are registered' has failed on host<>._
 
 **Possible Causes**
 This can happen if SUSE IP address is not whitelisted in NSG/Firewall for the app and DB subnets.
@@ -54,8 +59,8 @@ This can happen if SUSE IP address is not whitelisted in NSG/Firewall for the ap
 
 5. _Installation Error_
 
-**SAP Install Error Message**
-The ansible task 'roles-os/1.4-packages : 1.4 Packages: - Update OS packages: REDHAT-8' has failed on host <>.
+_**SAP Install Error Message**_
+_The ansible task 'roles-os/1.4-packages : 1.4 Packages: - Update OS packages: REDHAT-8' has failed on host <>._
 
 **Possible Causes**
 This can happen if RedHat IP address is not whitelisted in NSG/Firewall for the app and DB subnets.
