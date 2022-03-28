@@ -17,7 +17,7 @@
 
 2. When software installation fails with any error, there is a retry option which can be enabled for customer on request. To request the feature, please raise a github request. Before retrying installation using this link, please make sure all the errors have been fixed and infrastructure has not been changed
 
-3. _Installation Error_
+**3. _Installation Error_**
 
 **SAP Install Error Message**
 
@@ -44,7 +44,8 @@ Transient Issue
 -	Retry the install from portal
 -	If the issue persists, delete the VIS and create the infrastructure again and try the installation.
 
-4. _Installation Error_
+
+**4. _Installation Error_**
 
 _**SAP Install Error Message**_
 _The ansible task 'roles-os/1.3-repository : 1.3 Repository - Check that zypper repos are registered' has failed on host<>._
@@ -57,7 +58,8 @@ This can happen if SUSE IP address is not whitelisted in NSG/Firewall for the ap
 -	Retry the install from portal
 -	If the issue persists, delete the VIS and create the infrastructure again and try the installation.
 
-5. _Installation Error_
+
+**5. _Installation Error_**
 
 _**SAP Install Error Message**_
 _The ansible task 'roles-os/1.4-packages : 1.4 Packages: - Update OS packages: REDHAT-8' has failed on host <>._
