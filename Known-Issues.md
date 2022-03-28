@@ -15,7 +15,11 @@
 1. Software installation progress screen might show the Current step as Performing PreInstall Steps and remains there throughout the install process. 
 * The fix is in progress for this issue and it will be resolved soon.
 
+***
+
 2. When software installation fails with any error, there is a retry option which can be enabled for customer on request. To request the feature, please raise a github request. Before retrying installation using this link, please make sure all the errors have been fixed and infrastructure has not been changed
+
+***
 
 **3. _Installation Error_**
 
@@ -45,6 +49,8 @@ Transient Issue
 -	If the issue persists, delete the VIS and create the infrastructure again and try the installation.
 
 
+***
+
 **4. _Installation Error_**
 
 _**SAP Install Error Message**_
@@ -59,6 +65,8 @@ This can happen if SUSE IP address is not whitelisted in NSG/Firewall for the ap
 -	If the issue persists, delete the VIS and create the infrastructure again and try the installation.
 
 
+***
+
 **5. _Installation Error_**
 
 _**SAP Install Error Message**_
@@ -72,6 +80,8 @@ This can happen if RedHat IP address is not whitelisted in NSG/Firewall for the 
 -	Retry the install from portal
 -	If the issue persists, delete the VIS and create the infrastructure again and try the installation.
 
+
+***
 
 # ACSS Monitoring
 
