@@ -1,11 +1,11 @@
-Legal Terms
+
 
 **Terms applicable to Microsoft Azure Center for SAP solutions Private Preview**
 
 The Microsoft Azure Center for SAP Solutions Private Preview (the "PREVIEW") is licensed to you as part of your [Azure subscription](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fazure.microsoft.com%2Fen-us%2Fsupport%2Flegal%2F&data=02%7C01%7Ckatiejac%40microsoft.com%7C2d27ef55875e423f45bc08d683199edf%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C636840543391605672&sdata=Uuim1vq4RYaJcjWDIrrF0ytD6qsEv8w%2FRsyVCjtPMbo%3D&reserved=0) and subject to terms applicable to "Previews" as detailed in the Universal License Terms for Online Services section of the [Microsoft Product Terms](https://www.microsoft.com/licensing/terms/welcome/welcomepage) and the [Microsoft Products and Services Data Protection Addendum](https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA) ("DPA"). 
 
   
-**Confidentiality.** 
+**Confidentiality** 
 
 The PREVIEW and any associated materials or documentation are confidential information and subject to obligations in your Non-Disclosure Agreement with Microsoft.
 
