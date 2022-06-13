@@ -84,7 +84,4 @@ This can happen if RedHat IP address is not whitelisted in NSG/Firewall for the 
 
 ***
 
-# ACSS Monitoring
-
-1. While creating a new AMS resource, if you choose an RG which is different than the RG of VIS, then deployment will fail. Team is currently fixing the issue. After fix, you will be able to select any RG to create AMS resource. 
 
