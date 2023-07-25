@@ -1,5 +1,5 @@
-Welcome to the Azure Center for SAP solutions (ACSS) preview wiki!
+Welcome to the Azure Center for SAP solutions (ACSS) wiki!
 
-ACSS is in public preview from 19th July, 2022. The documentation is now available on Microsoft docs. 
+ACSS is Generally Available as of 15th May 2023. The documentation is now available on Microsoft docs. 
 
-To access the documentation for Azure Center for SAP solutions, please click [here](https://docs.microsoft.com/en-us/azure/center-sap-solutions/)
+[Documentation for Azure Center for SAP solutions](https://learn.microsoft.com/azure/sap/center-sap-solutions/overview)
